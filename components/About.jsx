@@ -16,7 +16,7 @@ const pillars = [
   {
     icon: FactoryIcon,
     title: 'Manufacture',
-    text: 'Our two factories produce and pack the Sunrise range with careful hygiene and clean, honest packaging.',
+    text: 'Our two factories produce and pack the Sunrise range with careful hygiene and clean , honest packaging, Mustard oil, Tasting salt, Bit salt, Atta, Flour, Baking powder, Corn flour and  Glycerin etc.',
     tone: 'bg-grass/10 text-grass',
   },
   {

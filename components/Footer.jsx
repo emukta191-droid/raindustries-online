@@ -39,7 +39,7 @@ export default function Footer() {
             <li>
               <a href={`mailto:${site.email}`} className="transition hover:text-sun">{site.email}</a>
             </li>
-            <li>{site.factories[1].address}</li>
+            <li>{site.factories[0]?.address}</li>
           </ul>
         </div>
       </div>

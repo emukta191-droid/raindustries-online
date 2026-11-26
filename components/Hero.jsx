@@ -5,7 +5,7 @@ import { ease } from './Reveal';
 import { ArrowIcon, LeafIcon, ShieldIcon, WhatsAppIcon } from './Icons';
 import { waLink } from '@/lib/site';
 
-const lines = ['100% Pure &', 'Nutritious', 'Food Products'];
+const lines = ['100% Pure &', 'Nutritious', 'Food, Personal  and skincare Products'];
 
 const stats = [
   { v: '2', l: 'Own factories' },
@@ -38,7 +38,7 @@ export default function Hero() {
             transition={{ duration: 0.6, ease }}
             className="inline-flex items-center gap-2 rounded-full bg-white/80 px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-berry ring-1 ring-berry/15 backdrop-blur"
           >
-            <LeafIcon width={16} height={16} /> Importer · Manufacturer · Supplier
+            <LeafIcon width={16} height={16} /> Importer · Manufacturer & Supplier
           </motion.p>
 
           <h1 className="mt-6 text-[2.6rem] font-extrabold leading-[1.02] text-leaf sm:text-6xl xl:text-7xl">

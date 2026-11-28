@@ -6,13 +6,14 @@ import Reveal, { SectionLabel } from './Reveal';
 import { useCart } from './Providers';
 import { orderLines } from './CartDrawer';
 import { site, waLink } from '@/lib/site';
-import { CheckIcon, MailIcon, PhoneIcon, PinIcon, WhatsAppIcon } from './Icons';
+import { CheckIcon, MailIcon, PhoneIcon, PinIcon, WhatsAppIcon, WeChatIcon } from './Icons';
 
 const customerTypes = ['Home customer', 'Shop / Retailer', 'Distributor / Dealer', 'Bakery / Restaurant'];
 
 const contacts = [
   { icon: PhoneIcon, label: 'Call us', value: site.phoneDisplay, href: `tel:${site.phone}` },
   { icon: WhatsAppIcon, label: 'WhatsApp', value: site.phoneDisplay, href: waLink('Hello R A Industries!'), external: true },
+  { icon: WeChatIcon, label: 'WeChat', value: site.wechat, href: `weixin://dl/chat?${site.wechat.replace(/[\s-]/g, '')}` },
   { icon: MailIcon, label: 'Email', value: site.email, href: `mailto:${site.email}` },
 ];
 
